@@ -222,6 +222,8 @@ import com.android.settings.wifi.p2p.WifiP2pSettings;
 import com.android.settings.wifi.savedaccesspoints2.SavedAccessPointsWifiSettings2;
 import com.android.settings.wifi.tether.WifiTetherSettings;
 
+import com.bootleggers.dumpster.MainDump;
+
 public class SettingsGateway {
 
     /**
@@ -410,6 +412,7 @@ public class SettingsGateway {
             NumberingSystemLocaleListFragment.class.getName(),
             BatteryInfoFragment.class.getName(),
             UserAspectRatioDetails.class.getName(),
+            MainDump.class.getName(),
             ScreenTimeoutSettings.class.getName(),
             ResetNetwork.class.getName(),
             VibrationIntensitySettingsFragment.class.getName(),
@@ -478,6 +481,7 @@ public class SettingsGateway {
             UserBackupSettingsActivity.class.getName(),
             Settings.MemtagPageActivity.class.getName(),
             Settings.NavigationModeSettingsActivity.class.getName(),
+            Settings.BootlegDumpsterActivity.class.getName(),
             Settings.ShadeSettingsActivity.class.getName(),
     };
 }

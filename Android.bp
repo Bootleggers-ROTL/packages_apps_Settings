@@ -55,16 +55,21 @@ android_library {
     srcs: [
         "src/**/*.java",
         "src/**/*.kt",
+        "src_dumpster/**/*.java",
+        "src_dumpster/**/*.kt",
+
     ],
     exclude_srcs: [
         "src/com/android/settings/biometrics/fingerprint2/lib/**/*.kt",
     ],
     javac_shard_size: 50,
     use_resource_processor: true,
+    aaptflags: ["--extra-packages com.bootleggers.dumpster"],
     resource_dirs: [
         "res",
         "res-export", // for external usage
         "res-product",
+        "res-dumpster",
     ],
     optional_uses_libs: ["com.android.extensions.appfunctions"],
     static_libs: [
@@ -187,6 +192,7 @@ java_defaults {
         shrink: true,
         proguard_flags_files: [
             ":Settings_proguard_flags",
+            "proguard-core.flags",
         ],
     },
 }
