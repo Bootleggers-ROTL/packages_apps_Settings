@@ -18,4 +18,10 @@
     <!-- Backup Transport selection settings menu and activity title -->
     <string name="backup_transport_setting_label">Change backup provider</string>
     <string name="backup_transport_title">Select backup provider</string>
+
+    <!-- About Bootleggers section -->
+    <string name="bootleggers_info_category">About the project</string>
+    <string name="bootleggers_info_version">Bootleggers version</string>
+    <string name="build_date">Build date</string>
+    <string name="security_patch_version">Security patch version</string>
 </resources>
