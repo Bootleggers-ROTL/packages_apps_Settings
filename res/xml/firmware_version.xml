@@ -21,7 +21,13 @@
     android:title="@string/firmware_version"
     settings:keywords="@string/keywords_android_version">
 
-    <!-- Android version -->
+    <!-- Bootleggers About logo -->
+    <PreferenceScreen
+        android:key="bootleg_about"
+        android:enabled="false"
+        android:layout="@layout/bootleg_about" />
+
+    <!-- About us -->
     <Preference
         android:key="btlg_about_info"
         android:order="1"
