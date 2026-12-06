@@ -22,9 +22,9 @@
     settings:keywords="@string/keywords_android_version">
 
     <!-- Bootleggers About logo -->
-    <PreferenceScreen
+    <com.android.settingslib.widget.LayoutPreference
         android:key="bootleg_about"
-        android:enabled="false"
+        android:selectable="false"
         android:layout="@layout/bootleg_about" />
 
     <!-- About us -->
